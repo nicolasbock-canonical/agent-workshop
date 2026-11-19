@@ -1,4 +1,8 @@
 snap install astral-uv --classic
+snap install git-ubuntu --classic
+
+apt-get update
+apt-get install --assume-yes devscripts
 
 cat <<'EOF' >>/etc/skel/.bashrc
 
