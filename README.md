@@ -5,7 +5,7 @@ This is a basic workshop setup.
 Usage
 
 ```console
-./workshop.sh --work /path/to/project/repo
+./refresh-workshop.sh --work /path/to/project/repo
 workshop shell
 ```
 
