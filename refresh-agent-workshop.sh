@@ -2,7 +2,7 @@
 
 set -e -u -o pipefail
 
-WORKSHOP_NAME=dev
+WORKSHOP_NAME=agent-workshop
 
 declare -i debug=0
 declare WORKSHOP_EXTRA_ARG=""
