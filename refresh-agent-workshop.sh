@@ -125,7 +125,7 @@ if [[ -n ${work_dir} ]]; then
     work_dir_expanded=$(realpath --canonicalize ${work_dir})
     if ! mount_is_current setup:mount "${work_dir_expanded}"; then
         stale+=("setup:mount")
-        MOUNTS[${stale}]="${work_dir_expanded}"
+        MOUNTS["setup:mount"]="${work_dir_expanded}"
     fi
 fi
 
