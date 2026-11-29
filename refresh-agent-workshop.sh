@@ -19,6 +19,7 @@ declare -A MOUNTS=(
     [opencode:opencode-config]='~/.config/opencode'
     [opencode:opencode-data]='~/.local/share/opencode'
     [skills:skills]='skills'
+    [uv:cache]='~/.cache/uv'
 )
 
 expand_home() {

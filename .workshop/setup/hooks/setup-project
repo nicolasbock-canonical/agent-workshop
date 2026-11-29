@@ -1,1 +1,2 @@
 uv tool install mcp-atlassian
+uv tool install specify-cli

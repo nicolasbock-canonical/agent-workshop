@@ -1,4 +1,3 @@
-snap install astral-uv --classic
 snap install git-ubuntu --classic
 
 apt-get update

@@ -10,3 +10,4 @@ sdks:
     channel: 2
   - name: project-setup
   - name: skills
+  - name: uv
